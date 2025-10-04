@@ -19,7 +19,7 @@ export default function Home() {
 
   return (
     <div className="flex flex-col items-center text-center">
-      <section className="relative flex h-[40vh] w-full flex-col items-center justify-center overflow-hidden">
+      <section className="relative flex h-[20vh] w-full flex-col items-center justify-center overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-transparent to-background" />
         <div className="relative z-10 flex flex-col items-center">
           <h1 className="font-headline text-5xl md:text-7xl lg:text-8xl font-semibold tracking-tighter text-glow">
