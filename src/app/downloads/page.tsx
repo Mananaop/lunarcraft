@@ -64,7 +64,7 @@ export default function DownloadsPage() {
                   height={720}
                   className="w-full h-auto object-cover opacity-70 group-hover:opacity-100 transition-opacity"
                 />
-                <div className="absolute inset-0 bg-black/50 flex items-center justify-center">
+                <div className="absolute inset-0 bg-black/50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                     <p className="font-headline text-2xl text-white text-glow">Watch the Setup Guide</p>
                 </div>
              </div>
