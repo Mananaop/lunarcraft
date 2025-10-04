@@ -35,18 +35,13 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-50 w-full border-b border-primary/10 bg-background/95 backdrop-blur-sm">
       <div className="container flex h-20 items-center">
-        <div className="mr-4 hidden md:flex">
-          <Link href="/" className="mr-6 flex items-center space-x-2">
-            <span className="font-bold text-xl font-headline text-glow">
-              LUNARCRAFT
-            </span>
-          </Link>
+        <div className="flex-1 hidden md:flex justify-center">
           <nav className="flex items-center space-x-6 text-sm font-medium">
             <NavItems />
           </nav>
         </div>
 
-        <div className="md:hidden">
+        <div className="md:hidden flex-1">
           <Sheet>
             <SheetTrigger asChild>
               <Button variant="ghost" size="icon">
@@ -66,11 +61,8 @@ export default function Header() {
             </SheetContent>
           </Sheet>
         </div>
-
-        <div className="flex flex-1 items-center justify-between space-x-2 md:justify-end">
-          <div className="w-full flex-1 md:w-auto md:flex-none">
-            {/* Search bar could go here */}
-          </div>
+        
+        <div className="flex items-center justify-end space-x-2">
           <nav className="flex items-center gap-4">
             <a
               href="https://www.youtube.com/@Lunarcraft69"
