@@ -2,6 +2,15 @@ import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import { DiscordIcon } from '@/components/icons/discord-icon';
 import { Download } from 'lucide-react';
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardHeader,
+  CardTitle,
+} from '@/components/ui/card';
+import { lunarClientManager } from '@/lib/data';
+import { LunarClientIcon } from '@/components/icons/lunar-client-icon';
 
 export default function Home() {
   return (
@@ -27,15 +36,33 @@ export default function Home() {
             <p className="max-w-2xl text-lg text-muted-foreground">
               Essential tools and clients to enhance your gaming experience.
             </p>
-            <Link href="/downloads" passHref>
-                <Button
-                  size="lg"
-                  className="mt-4 font-bold text-lg bg-transparent border-2 border-primary text-primary rounded-full hover:bg-primary/10 hover:text-glow transition-all duration-300 animate-pulse-glow"
-                >
-                  <Download className="mr-2 h-5 w-5" />
-                  View Downloads
-                </Button>
-            </Link>
+            <div className="mt-8 flex justify-center w-full">
+              <Card className="w-full max-w-lg bg-slate-500/10 backdrop-blur-sm card-border-glow">
+                <CardHeader className="items-center">
+                  <div className="p-4 bg-primary/10 rounded-full mb-4">
+                    <LunarClientIcon className="w-16 h-16 text-cyan-400" />
+                  </div>
+                  <CardTitle className="font-headline text-3xl text-glow-accent">
+                    {lunarClientManager.title}
+                  </CardTitle>
+                  <CardDescription>
+                    The essential tool for Lunar Client users. Manage your
+                    client with ease.
+                  </CardDescription>
+                </CardHeader>
+                <CardContent>
+                  <Link href={lunarClientManager.downloadUrl} passHref>
+                    <Button
+                      size="lg"
+                      className="w-full mt-4 font-bold text-lg bg-primary text-primary-foreground rounded-full hover:bg-primary/80 transition-all duration-300 transform hover:scale-105"
+                    >
+                      <Download className="mr-2 h-5 w-5" />
+                      Download Now
+                    </Button>
+                  </Link>
+                </CardContent>
+              </Card>
+            </div>
           </div>
         </div>
       </section>
@@ -50,7 +77,8 @@ export default function Home() {
               Join the Community
             </h2>
             <p className="max-w-2xl text-lg text-muted-foreground">
-              Connect with fellow gamers, get help, and stay updated on the latest tutorials and content.
+              Connect with fellow gamers, get help, and stay updated on the
+              latest tutorials and content.
             </p>
             <a
               href="https://discord.gg/9wzJuFxrJy"
