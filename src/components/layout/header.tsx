@@ -4,10 +4,10 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { cn } from '@/lib/utils';
-import { Youtube, Discord } from 'lucide-react';
+import { Youtube, Menu } from 'lucide-react';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { Button } from '@/components/ui/button';
-import { Menu } from 'lucide-react';
+import { DiscordIcon } from '../icons/discord-icon';
 
 const navLinks = [
   { href: '/', label: 'Home' },
@@ -88,7 +88,7 @@ export default function Header() {
               aria-label="Discord"
               className="group"
             >
-              <Discord className="h-6 w-6 text-indigo-400 group-hover:text-indigo-300 group-hover:scale-110 transition-all" />
+              <DiscordIcon className="h-6 w-6 text-indigo-400 group-hover:text-indigo-300 group-hover:scale-110 transition-all" />
             </a>
           </nav>
         </div>

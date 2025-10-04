@@ -1,6 +1,6 @@
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
-import { Discord } from 'lucide-react';
+import { DiscordIcon } from '@/components/icons/discord-icon';
 import { Download } from 'lucide-react';
 import {
   Card,
@@ -89,7 +89,7 @@ export default function Home() {
                 size="lg"
                 className="group mt-4 gap-3 bg-indigo-500 text-white hover:bg-indigo-400 hover:shadow-lg hover:shadow-indigo-500/50 transition-all duration-300 transform hover:-translate-y-1"
               >
-                <Discord className="h-6 w-6 text-white" />
+                <DiscordIcon className="h-6 w-6 text-white" />
                 <span className="font-bold">Join on Discord</span>
               </Button>
             </a>
