@@ -1,3 +1,55 @@
+import { Button } from '@/components/ui/button';
+import Link from 'next/link';
+import { DiscordIcon } from '@/components/icons/discord-icon';
+
 export default function Home() {
-  return <></>;
+  return (
+    <div className="flex flex-col items-center text-center">
+      <section className="relative flex h-[calc(100vh-5rem)] w-full flex-col items-center justify-center overflow-hidden bg-grid-pattern">
+        <div className="absolute inset-0 bg-gradient-to-b from-transparent to-background" />
+        <div className="relative z-10 flex flex-col items-center">
+          <h1 className="font-headline text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter text-glow">
+            LEVEL UP YOUR GAME
+          </h1>
+          <Link href="/tutorials" passHref>
+            <Button
+              size="lg"
+              className="mt-8 font-bold text-lg bg-transparent border-2 border-primary text-primary rounded-full hover:bg-primary/10 hover:text-glow transition-all duration-300 animate-pulse-glow"
+            >
+              Watch Tutorials on YouTube
+            </Button>
+          </Link>
+        </div>
+      </section>
+
+      <section
+        id="community"
+        className="w-full py-20 lg:py-32 bg-background border-t border-primary/20"
+      >
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="flex flex-col items-center gap-6">
+            <h2 className="text-4xl md:text-5xl font-bold font-headline tracking-tight text-glow-accent">
+              Join the Community
+            </h2>
+            <p className="max-w-2xl text-lg text-muted-foreground">
+              Connect with fellow gamers, get help, and stay updated on the latest tutorials and content.
+            </p>
+            <a
+              href="https://discord.gg/9wzJuFxrJy"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <Button
+                size="lg"
+                className="group mt-4 gap-3 bg-indigo-500 text-white hover:bg-indigo-400 hover:shadow-lg hover:shadow-indigo-500/50 transition-all duration-300 transform hover:-translate-y-1"
+              >
+                <DiscordIcon className="h-6 w-6 text-white" />
+                <span className="font-bold">Join on Discord</span>
+              </Button>
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
 }
