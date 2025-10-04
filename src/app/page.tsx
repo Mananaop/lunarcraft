@@ -1,3 +1,4 @@
+
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import { DiscordIcon } from '@/components/icons/discord-icon';
@@ -19,9 +20,19 @@ export default function Home() {
 
   return (
     <div className="flex flex-col items-center text-center">
-      <section className="relative flex h-[20vh] w-full flex-col items-center justify-center overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-b from-transparent to-background" />
-        <div className="relative z-10 flex flex-col items-center">
+      <section className="relative flex h-[80vh] w-full flex-col items-center justify-center overflow-hidden">
+        <video
+          autoPlay
+          loop
+          muted
+          playsInline
+          className="absolute top-0 left-0 w-full h-full object-cover z-0"
+        >
+          <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+        <div className="absolute inset-0 bg-black/50 z-10" />
+        <div className="relative z-20 flex flex-col items-center">
           <h1 className="font-headline text-5xl md:text-7xl lg:text-8xl font-semibold tracking-tighter text-glow">
             LUNARCRAFT
           </h1>
