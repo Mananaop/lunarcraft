@@ -13,7 +13,7 @@ export default function Footer() {
         <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-primary to-transparent animate-pulse" />
         <div className="flex flex-col md:flex-row justify-between items-center text-center md:text-left">
           <div className="mb-4 md:mb-0">
-            <p className="text-sm text-cyan-400">
+            <p className="text-sm text-primary">
               Copyright &copy; {new Date().getFullYear()} LunarCraft. All Rights Reserved.
             </p>
             <p className="text-xs text-muted-foreground mt-1">

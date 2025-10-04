@@ -43,7 +43,7 @@ export default function Home() {
               <Card className="w-full max-w-md bg-slate-500/10 backdrop-blur-sm card-border-glow overflow-hidden">
                 <CardHeader className="items-center pb-4">
                   <div className="p-3 bg-primary/10 rounded-full mb-2">
-                    <LunarClientIcon className="w-12 h-12 text-cyan-400" />
+                    <LunarClientIcon className="w-12 h-12 text-primary" />
                   </div>
                   <CardTitle className="font-headline text-2xl text-glow-accent">
                     {lunarClientManager.title}

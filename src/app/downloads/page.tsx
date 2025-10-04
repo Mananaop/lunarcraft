@@ -24,7 +24,7 @@ export default function DownloadsPage() {
         <Card className="w-full max-w-4xl bg-slate-500/10 backdrop-blur-sm card-border-glow overflow-hidden">
           <div className="md:flex">
             <div className="md:w-1/3 bg-primary/5 flex items-center justify-center p-8">
-              <LunarClientIcon className="w-32 h-32 text-cyan-400" />
+              <LunarClientIcon className="w-32 h-32 text-primary" />
             </div>
             <div className="md:w-2/3 p-8 flex flex-col justify-between">
               <div>
