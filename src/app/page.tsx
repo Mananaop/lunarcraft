@@ -12,15 +12,31 @@ export default function Home() {
           <h1 className="font-headline text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter text-glow">
             LUNARCRAFT
           </h1>
-          <Link href="/downloads" passHref>
-            <Button
-              size="lg"
-              className="mt-8 font-bold text-lg bg-transparent border-2 border-primary text-primary rounded-full hover:bg-primary/10 hover:text-glow transition-all duration-300 animate-pulse-glow"
-            >
-              <Download className="mr-2 h-5 w-5" />
-              View Downloads
-            </Button>
-          </Link>
+        </div>
+      </section>
+
+      <section
+        id="downloads"
+        className="w-full py-20 lg:py-32 bg-background border-t border-primary/20"
+      >
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="flex flex-col items-center gap-6">
+            <h2 className="text-4xl md:text-5xl font-bold font-headline tracking-tight text-glow-accent">
+              Downloads
+            </h2>
+            <p className="max-w-2xl text-lg text-muted-foreground">
+              Essential tools and clients to enhance your gaming experience.
+            </p>
+            <Link href="/downloads" passHref>
+                <Button
+                  size="lg"
+                  className="mt-4 font-bold text-lg bg-transparent border-2 border-primary text-primary rounded-full hover:bg-primary/10 hover:text-glow transition-all duration-300 animate-pulse-glow"
+                >
+                  <Download className="mr-2 h-5 w-5" />
+                  View Downloads
+                </Button>
+            </Link>
+          </div>
         </div>
       </section>
 
