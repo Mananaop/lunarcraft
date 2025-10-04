@@ -19,7 +19,7 @@ export default function Home() {
 
   return (
     <div className="flex flex-col items-center text-center">
-      <section className="relative flex h-[50vh] w-full flex-col items-center justify-center overflow-hidden">
+      <section className="relative flex h-[40vh] w-full flex-col items-center justify-center overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-transparent to-background" />
         <div className="relative z-10 flex flex-col items-center">
           <h1 className="font-headline text-5xl md:text-7xl lg:text-8xl font-semibold tracking-tighter text-glow">
@@ -42,7 +42,7 @@ export default function Home() {
             </p>
             <div className="mt-4 flex justify-center w-full">
               <Card className="w-full max-w-md bg-slate-500/10 backdrop-blur-sm card-border-glow overflow-hidden">
-                <CardHeader className="items-center pb-4 pt-4">
+                <CardHeader className="items-center pb-0 pt-4">
                   <div className="p-2 bg-primary/10 rounded-full mb-1">
                     <LunarClientIcon className="w-10 h-10 text-primary" />
                   </div>
@@ -53,7 +53,7 @@ export default function Home() {
                     The essential tool for Lunar Client users.
                   </CardDescription>
                 </CardHeader>
-                <CardContent className="px-2 pb-2">
+                <CardContent className="p-2">
                   <Link href={lunarClientManager.downloadUrl} passHref>
                     <Button
                       size="sm"

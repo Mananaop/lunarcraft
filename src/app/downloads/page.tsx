@@ -12,7 +12,7 @@ export default function DownloadsPage() {
   return (
     <div className="container mx-auto px-4 py-12 sm:px-6 lg:px-8">
       <div className="text-center mb-12">
-        <h1 className="text-4xl md:text-5xl font-bold font-headline tracking-tight text-glow-accent">
+        <h1 className="text-4xl md:text-5xl font-bold font-headline tracking-tight">
           Downloads
         </h1>
         <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
@@ -29,7 +29,7 @@ export default function DownloadsPage() {
             <div className="md:w-2/3 p-8 flex flex-col justify-between">
               <div>
                 <CardHeader className="p-0 mb-4">
-                  <CardTitle className="font-headline text-3xl text-glow-accent">
+                  <CardTitle className="font-headline text-3xl">
                     {lunarClientManager.title}
                   </CardTitle>
                 </CardHeader>
