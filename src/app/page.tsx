@@ -30,11 +30,11 @@ export default function Home() {
 
       <section
         id="downloads"
-        className="w-full bg-background"
+        className="w-full bg-background py-12"
       >
         <div className="container mx-auto px-4 md:px-6">
           <div className="flex flex-col items-center gap-4">
-            <h2 className="text-3xl md:text-4xl font-bold font-headline tracking-tight text-glow-accent">
+            <h2 className="text-3xl md:text-4xl font-bold font-headline tracking-tight">
               Downloads
             </h2>
             <p className="max-w-2xl text-md text-muted-foreground">
@@ -46,7 +46,7 @@ export default function Home() {
                   <div className="p-2 bg-primary/10 rounded-full mb-1">
                     <LunarClientIcon className="w-10 h-10 text-primary" />
                   </div>
-                  <CardTitle className="font-headline text-xl text-glow-accent">
+                  <CardTitle className="font-headline text-xl">
                     {lunarClientManager.title}
                   </CardTitle>
                   <CardDescription className="text-xs">
@@ -74,7 +74,7 @@ export default function Home() {
                         className="w-full h-auto object-cover opacity-70 group-hover:opacity-100 transition-opacity"
                         />
                         <div className="absolute inset-0 bg-black/50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                            <p className="font-headline text-lg text-white text-glow">Watch Guide</p>
+                            <p className="font-headline text-lg text-white">Watch Guide</p>
                         </div>
                     </div>
                 </Link>
@@ -86,22 +86,22 @@ export default function Home() {
 
       <section id="tutorials" className="w-full py-12">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="text-center mb-12">
-                <h2 className="text-4xl md:text-5xl font-bold font-headline tracking-tight text-glow-accent">
-                Tutorials
-                </h2>
-                <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-                Browse our collection of pro-level tutorials to improve your gameplay.
-                </p>
-            </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                {tutorials.map((tutorial) => (
-                <TutorialCard key={tutorial.id} tutorial={tutorial} />
-                ))}
-            </div>
+          <div className="text-center mb-12">
+            <h2 className="text-4xl md:text-5xl font-bold font-headline tracking-tight">
+              Tutorials
+            </h2>
+            <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
+              Browse our collection of pro-level tutorials to improve your
+              gameplay.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+            {tutorials.map((tutorial) => (
+              <TutorialCard key={tutorial.id} tutorial={tutorial} />
+            ))}
+          </div>
         </div>
       </section>
-
 
       <section
         id="community"
@@ -109,7 +109,7 @@ export default function Home() {
       >
         <div className="container mx-auto px-4 md:px-6">
           <div className="flex flex-col items-center gap-6">
-            <h2 className="text-4xl md:text-5xl font-bold font-headline tracking-tight text-glow-accent">
+            <h2 className="text-4xl md:text-5xl font-bold font-headline tracking-tight">
               Join the Community
             </h2>
             <p className="max-w-2xl text-lg text-muted-foreground">
