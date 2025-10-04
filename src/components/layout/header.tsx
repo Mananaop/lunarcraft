@@ -34,14 +34,8 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-primary/10 bg-background/95 backdrop-blur-sm">
-      <div className="container flex h-20 items-center">
-        <div className="flex-1 hidden md:flex justify-center">
-          <nav className="flex items-center space-x-6 text-sm font-medium">
-            <NavItems />
-          </nav>
-        </div>
-
-        <div className="md:hidden flex-1">
+      <div className="container flex h-20 items-center justify-between">
+        <div className="md:hidden">
           <Sheet>
             <SheetTrigger asChild>
               <Button variant="ghost" size="icon">
@@ -61,6 +55,10 @@ export default function Header() {
             </SheetContent>
           </Sheet>
         </div>
+
+        <nav className="hidden md:flex items-center space-x-6 text-sm font-medium mx-auto">
+          <NavItems />
+        </nav>
         
         <div className="flex items-center justify-end space-x-2">
           <nav className="flex items-center gap-4">
