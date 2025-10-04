@@ -1,6 +1,7 @@
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import { DiscordIcon } from '@/components/icons/discord-icon';
+import { Download } from 'lucide-react';
 
 export default function Home() {
   return (
@@ -9,14 +10,15 @@ export default function Home() {
         <div className="absolute inset-0 bg-gradient-to-b from-transparent to-background" />
         <div className="relative z-10 flex flex-col items-center">
           <h1 className="font-headline text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter text-glow">
-            LEVEL UP YOUR GAME
+            LUNARCRAFT
           </h1>
-          <Link href="/tutorials" passHref>
+          <Link href="/downloads" passHref>
             <Button
               size="lg"
               className="mt-8 font-bold text-lg bg-transparent border-2 border-primary text-primary rounded-full hover:bg-primary/10 hover:text-glow transition-all duration-300 animate-pulse-glow"
             >
-              Watch Tutorials on YouTube
+              <Download className="mr-2 h-5 w-5" />
+              View Downloads
             </Button>
           </Link>
         </div>
