@@ -9,9 +9,10 @@ import {
   CardHeader,
   CardTitle,
 } from '@/components/ui/card';
-import { lunarClientManager } from '@/lib/data';
+import { lunarClientManager, tutorials } from '@/lib/data';
 import { LunarClientIcon } from '@/components/icons/lunar-client-icon';
 import Image from 'next/image';
+import { TutorialCard } from '@/components/tutorial-card';
 
 export default function Home() {
   const thumbnailUrl = `https://i.ytimg.com/vi/${lunarClientManager.videoId}/hqdefault.jpg`;
@@ -79,6 +80,31 @@ export default function Home() {
                 </Link>
               </Card>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="tutorials" className="w-full py-20 lg:py-32 bg-background border-t border-primary/20">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-4xl md:text-5xl font-bold font-headline tracking-tight text-glow-accent">
+              Tutorials
+            </h2>
+            <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
+              Browse our collection of pro-level tutorials to improve your gameplay.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+            {tutorials.slice(0, 4).map((tutorial) => (
+              <TutorialCard key={tutorial.id} tutorial={tutorial} />
+            ))}
+          </div>
+           <div className="text-center mt-12">
+            <Link href="/tutorials" passHref>
+              <Button size="lg" variant="outline" className="font-bold border-accent text-accent hover:bg-accent/10 transition-all duration-300">
+                View All Tutorials
+              </Button>
+            </Link>
           </div>
         </div>
       </section>
