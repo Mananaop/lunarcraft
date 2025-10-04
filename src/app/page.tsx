@@ -22,7 +22,7 @@ export default function Home() {
       <section className="relative flex h-[50vh] w-full flex-col items-center justify-center overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-transparent to-background" />
         <div className="relative z-10 flex flex-col items-center">
-          <h1 className="font-headline text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter text-glow">
+          <h1 className="font-headline text-5xl md:text-7xl lg:text-8xl font-semibold tracking-tighter text-glow">
             LUNARCRAFT
           </h1>
         </div>
@@ -30,7 +30,7 @@ export default function Home() {
 
       <section
         id="downloads"
-        className="w-full py-12 bg-background"
+        className="w-full bg-background"
       >
         <div className="container mx-auto px-4 md:px-6">
           <div className="flex flex-col items-center gap-4">
@@ -84,23 +84,24 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="tutorials" className="w-full py-20 lg:py-32 bg-background border-t border-primary/20">
+      <section id="tutorials" className="w-full py-12">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
-            <h2 className="text-4xl md:text-5xl font-bold font-headline tracking-tight text-glow-accent">
-              Tutorials
-            </h2>
-            <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-              Browse our collection of pro-level tutorials to improve your gameplay.
-            </p>
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-            {tutorials.map((tutorial) => (
-              <TutorialCard key={tutorial.id} tutorial={tutorial} />
-            ))}
-          </div>
+            <div className="text-center mb-12">
+                <h2 className="text-4xl md:text-5xl font-bold font-headline tracking-tight text-glow-accent">
+                Tutorials
+                </h2>
+                <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
+                Browse our collection of pro-level tutorials to improve your gameplay.
+                </p>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+                {tutorials.map((tutorial) => (
+                <TutorialCard key={tutorial.id} tutorial={tutorial} />
+                ))}
+            </div>
         </div>
       </section>
+
 
       <section
         id="community"
