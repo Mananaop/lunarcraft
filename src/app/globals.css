@@ -36,7 +36,7 @@ body {
   }
 
   .dark {
-    --background: 0 0% 3%; /* near-black #080808 */
+    --background: 0 0% 0%; /* black #000000 */
     --foreground: 0 0% 88%; /* soft grey/white #E0E0E0 */
     --card: 240 4% 10%;
     --card-foreground: 0 0% 98%;

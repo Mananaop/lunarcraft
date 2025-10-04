@@ -18,7 +18,7 @@ export default function Home() {
 
   return (
     <div className="flex flex-col items-center text-center">
-      <section className="relative flex h-[50vh] w-full flex-col items-center justify-center overflow-hidden bg-grid-pattern">
+      <section className="relative flex h-[50vh] w-full flex-col items-center justify-center overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-transparent to-background" />
         <div className="relative z-10 flex flex-col items-center">
           <h1 className="font-headline text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter text-glow">
@@ -41,25 +41,25 @@ export default function Home() {
             </p>
             <div className="mt-4 flex justify-center w-full">
               <Card className="w-full max-w-md bg-slate-500/10 backdrop-blur-sm card-border-glow overflow-hidden">
-                <CardHeader className="items-center pb-4">
-                  <div className="p-3 bg-primary/10 rounded-full mb-2">
-                    <LunarClientIcon className="w-12 h-12 text-primary" />
+                <CardHeader className="items-center pb-4 pt-4">
+                  <div className="p-2 bg-primary/10 rounded-full mb-1">
+                    <LunarClientIcon className="w-10 h-10 text-primary" />
                   </div>
-                  <CardTitle className="font-headline text-2xl text-glow-accent">
+                  <CardTitle className="font-headline text-xl text-glow-accent">
                     {lunarClientManager.title}
                   </CardTitle>
-                  <CardDescription className="text-sm">
-                    The essential tool for Lunar Client users. Manage your
-                    client with ease.
+                  <CardDescription className="text-xs">
+                    The essential tool for Lunar Client users.
                   </CardDescription>
                 </CardHeader>
-                <CardContent className="px-4 pb-4">
+                <CardContent className="px-2 pb-2">
                   <Link href={lunarClientManager.downloadUrl} passHref>
                     <Button
-                      className="w-full font-bold bg-primary text-primary-foreground rounded-full hover:bg-primary/80 transition-all duration-300 transform hover:scale-105"
+                      size="sm"
+                      className="w-full font-bold bg-primary text-primary-foreground rounded-md hover:bg-primary/80 transition-all duration-300 transform hover:scale-105"
                     >
                       <Download className="mr-2 h-4 w-4" />
-                      Download Now
+                      Download
                     </Button>
                   </Link>
                 </CardContent>
@@ -73,7 +73,7 @@ export default function Home() {
                         className="w-full h-auto object-cover opacity-70 group-hover:opacity-100 transition-opacity"
                         />
                         <div className="absolute inset-0 bg-black/50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                            <p className="font-headline text-lg text-white text-glow">Watch the Setup Guide</p>
+                            <p className="font-headline text-lg text-white text-glow">Watch Guide</p>
                         </div>
                     </div>
                 </Link>
