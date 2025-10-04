@@ -11,8 +11,11 @@ import {
 } from '@/components/ui/card';
 import { lunarClientManager } from '@/lib/data';
 import { LunarClientIcon } from '@/components/icons/lunar-client-icon';
+import Image from 'next/image';
 
 export default function Home() {
+  const thumbnailUrl = `https://i.ytimg.com/vi/${lunarClientManager.videoId}/hqdefault.jpg`;
+
   return (
     <div className="flex flex-col items-center text-center">
       <section className="relative flex h-[50vh] w-full flex-col items-center justify-center overflow-hidden bg-grid-pattern">
@@ -26,7 +29,7 @@ export default function Home() {
 
       <section
         id="downloads"
-        className="w-full py-12 lg:py-24 bg-background border-t border-primary/20"
+        className="w-full pt-12 lg:pt-24 bg-background"
       >
         <div className="container mx-auto px-4 md:px-6">
           <div className="flex flex-col items-center gap-6">
@@ -37,7 +40,7 @@ export default function Home() {
               Essential tools and clients to enhance your gaming experience.
             </p>
             <div className="mt-8 flex justify-center w-full">
-              <Card className="w-full max-w-lg bg-slate-500/10 backdrop-blur-sm card-border-glow">
+              <Card className="w-full max-w-lg bg-slate-500/10 backdrop-blur-sm card-border-glow overflow-hidden">
                 <CardHeader className="items-center">
                   <div className="p-4 bg-primary/10 rounded-full mb-4">
                     <LunarClientIcon className="w-16 h-16 text-cyan-400" />
@@ -50,7 +53,7 @@ export default function Home() {
                     client with ease.
                   </CardDescription>
                 </CardHeader>
-                <CardContent>
+                <CardContent className="px-6 pb-6">
                   <Link href={lunarClientManager.downloadUrl} passHref>
                     <Button
                       size="lg"
@@ -61,6 +64,20 @@ export default function Home() {
                     </Button>
                   </Link>
                 </CardContent>
+                <Link href={`https://youtu.be/${lunarClientManager.videoId}`} target="_blank" rel="noopener noreferrer" className="block group">
+                    <div className="relative">
+                        <Image
+                        src={thumbnailUrl}
+                        alt="LunarClient Manager Guide"
+                        width={1280}
+                        height={720}
+                        className="w-full h-auto object-cover opacity-70 group-hover:opacity-100 transition-opacity"
+                        />
+                        <div className="absolute inset-0 bg-black/50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <p className="font-headline text-xl text-white text-glow">Watch the Setup Guide</p>
+                        </div>
+                    </div>
+                </Link>
               </Card>
             </div>
           </div>
