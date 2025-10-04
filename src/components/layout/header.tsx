@@ -4,8 +4,7 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { cn } from '@/lib/utils';
-import { YoutubeIcon } from '@/components/icons/youtube-icon';
-import { DiscordIcon } from '@/components/icons/discord-icon';
+import { Youtube, Discord } from 'lucide-react';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { Button } from '@/components/ui/button';
 import { Menu } from 'lucide-react';
@@ -80,7 +79,7 @@ export default function Header() {
               aria-label="YouTube"
               className="group"
             >
-              <YoutubeIcon className="h-6 w-6 text-red-600 group-hover:text-red-500 group-hover:scale-110 transition-all" />
+              <Youtube className="h-6 w-6 text-red-600 group-hover:text-red-500 group-hover:scale-110 transition-all" />
             </a>
             <a
               href="https://discord.gg/9wzJuFxrJy"
@@ -89,7 +88,7 @@ export default function Header() {
               aria-label="Discord"
               className="group"
             >
-              <DiscordIcon className="h-6 w-6 text-indigo-400 group-hover:text-indigo-300 group-hover:scale-110 transition-all" />
+              <Discord className="h-6 w-6 text-indigo-400 group-hover:text-indigo-300 group-hover:scale-110 transition-all" />
             </a>
           </nav>
         </div>
